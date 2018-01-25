@@ -2,7 +2,14 @@
 
 ## Toolbar
 
-## FrameLayout   fragment_container
+
+### 
+`            android:minHeight="?attr/actionBarSize"
+            android:background="@color/colorPrimary"
+            android:fitsSystemWindows="true"`
+
+
+## FrameLayout           fragment_container
 
 
 ## NavigationView
